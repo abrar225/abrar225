@@ -1,25 +1,28 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark-still.png">
-  <img src="./assets/profile/hero-light-still.png" alt="Abrar Akhunji · AI and software engineering" width="100%">
-</picture>
+<img src="assets/mixtape/side-a.svg" width="100%" alt="Abrar Akhunji’s developer mixtape · Eight public projects and a 52-week contribution equalizer">
 
-[Portfolio](https://abrarakhunji.com/) · [LinkedIn](https://www.linkedin.com/in/abrar-akhunji-1a116524b) · [Email](mailto:moabrarakhunji@gmail.com)
+<img src="assets/mixtape/notes.svg" width="100%" alt="I’m Abrar Akhunji. I build tools for offline speech, API testing and AI agents. I also write rap.">
 
-I’m **Abrar Akhunji**, a software engineer in India. I build tools for people who work with audio, APIs and AI agents. I’m especially interested in how much a desktop app can do locally, from transcribing speech to inspecting a request before it leaves your machine.
+<img src="assets/mixtape/tracks.svg" width="100%" alt="Side B · A terminal coding assistant fork, an API workbench, offline dictation, a motion guide, an agent skill catalog and a macOS broadcast studio">
 
-## Selected work
+[FIXO_CLI](https://github.com/abrar225/FIXO_CLI) · [PacketLark](https://github.com/abrar225/packetlark) · [FixoFlow](https://github.com/abrar225/FixoFlow) · [PlayBook](https://github.com/abrar225/PlayBook) · [KnackHound](https://github.com/abrar225/KnackHound) · [Framecast Studio](https://github.com/abrar225/Framecast-Studio)
 
-| Project | What it does | Inside the code |
+<img src="assets/mixtape/levels.svg" width="100%" alt="Primary languages across original public projects and weekly GitHub activity. Snapshot date shown on Side A.">
+
+[Portfolio](https://abrarakhunji.com/) · [LinkedIn](https://www.linkedin.com/in/abrar-akhunji-1a116524b) · [All repositories](https://github.com/abrar225?tab=repositories)
+
+<details>
+<summary>Behind the tracks · code, tests and live demos</summary>
+
+| Project | Explore the implementation | Try it |
 | --- | --- | --- |
-| [FixoFlow](https://fixoflow.tech/) | Turns speech into text offline. | [Audio capture and slicing](https://github.com/abrar225/FixoFlow/tree/HEAD/fixoflow/audio) · [Speech recognition](https://github.com/abrar225/FixoFlow/tree/HEAD/fixoflow/stt) |
-| [PacketLark](https://packetlark.knackhound.online/) | A local workbench for building, sending and inspecting API requests. | [Request execution](https://github.com/abrar225/packetlark/tree/HEAD/src/core) · [Boundary tests](https://github.com/abrar225/packetlark/blob/HEAD/tests/execution-boundaries.test.ts) |
-| [KnackHound](https://knackhound.online/) | Helps developers find skills for AI agents. | [Repository](https://github.com/abrar225/KnackHound) |
-| [Framecast Studio](https://abrar225.github.io/Framecast-Studio/) | Records screens and streams live from macOS. | [Swift sources](https://github.com/abrar225/Framecast-Studio/tree/HEAD/Sources) · [Tests](https://github.com/abrar225/Framecast-Studio/tree/HEAD/Tests) |
+| FixoFlow | [Audio pipeline](https://github.com/abrar225/FixoFlow/tree/main/fixoflow/audio) · [Speech recognition](https://github.com/abrar225/FixoFlow/tree/main/fixoflow/stt) | [Download](https://fixoflow.tech/download/) |
+| PacketLark | [Core](https://github.com/abrar225/packetlark/tree/main/src/core) · [Execution tests](https://github.com/abrar225/packetlark/blob/main/tests/execution-boundaries.test.ts) | [Preview](https://packetlark.knackhound.online/) |
+| Framecast Studio | [Swift sources](https://github.com/abrar225/Framecast-Studio/tree/main/Sources) · [Tests](https://github.com/abrar225/Framecast-Studio/tree/main/Tests) | [Walkthrough](https://abrar225.github.io/Framecast-Studio/) |
+| KnackHound | [Benchmarks](https://github.com/abrar225/KnackHound/blob/main/docs/BENCHMARKS.md) | [Find a skill](https://knackhound.online/) |
+| Motion Playbook | [Registry](https://github.com/abrar225/PlayBook/blob/main/src/registry.ts) | [Browse examples](https://knackhound.online/playbook) |
 
-## Two experiments to explore
+Also on Side A · [Portfolio source](https://github.com/abrar225/Abrar-Akhunji) · [FH Connect](https://github.com/abrar225/FH-Connect)
 
-**[Motion Playbook](https://github.com/abrar225/PlayBook)** — Browse motion studies and trace an interaction from its [catalog entry](https://github.com/abrar225/PlayBook/blob/HEAD/src/registry.ts) to a [renderer](https://github.com/abrar225/PlayBook/tree/HEAD/dist/lab/recipes).
+The charts use a dated snapshot of public GitHub data. Each original public project counts once toward its primary language. [Artwork generator](assets/mixtape/make.py) · Design inspired by GitSkins Mixtape.
 
-**[FIFA 20 player analysis](https://github.com/abrar225/FIFA-20-Player-Analysis-Clustering)** — Compare player profiles with clustering and dimensionality reduction. The [Streamlit app](https://github.com/abrar225/FIFA-20-Player-Analysis-Clustering/blob/HEAD/app.py) and dataset live together.
-
-Outside software, I write and record rap. If you’re working on local speech tools or developer workflows, [I’d love to hear what you’re building](mailto:moabrarakhunji@gmail.com).
+</details>
